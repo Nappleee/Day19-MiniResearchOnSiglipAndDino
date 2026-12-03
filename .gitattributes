@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+# Preserve provenance-bound bytes; their SHA-256 is part of the experiment.
+data/labels.csv -text
+data/manifest.json -text
+results/evaluation/frozen_labels.csv -text
